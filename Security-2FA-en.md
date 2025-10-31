@@ -1,4 +1,4 @@
-[English](Home.md) | [中文](../zh-CN/安全-双因素认证.md) | [Back to Directory](Home.md)
+[English](#) | [中文](Security-2FA-zh)
 
 ---
 

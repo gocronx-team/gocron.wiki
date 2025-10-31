@@ -1,4 +1,4 @@
-[English](Home.md) | [中文](../zh-CN/API.md) | [Back to Directory](Home.md)
+[English](#) | [中文](API-zh)
 
 ---
 

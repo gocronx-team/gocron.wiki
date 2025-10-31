@@ -1,4 +1,4 @@
-[English](Home.md) | [中文](../zh-CN/安全-TLS双向认证.md) | [Back to Directory](Home.md)
+[English](#) | [中文](Security-TLS-zh)
 
 ---
 

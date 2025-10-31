@@ -1,4 +1,4 @@
-[English](Home.md) | [中文](../zh-CN/配置文件.md) | [Back to Directory](Home.md)
+[English](#) | [中文](Configuration-zh) | [Back to Directory](Home-en)
 
 ---
 

@@ -1,4 +1,4 @@
-[English](../en/Troubleshooting.md) | [中文](Home.md) | [返回目录](Home.md)
+[English](Troubleshooting-en) | [中文](#) | [返回目录](Home-zh)
 
 ---
 

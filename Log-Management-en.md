@@ -1,4 +1,4 @@
-[English](Home.md) | [中文](../zh-CN/日志管理.md) | [Back to Directory](Home.md)
+[English](#) | [中文](Log-Management-zh)
 
 ---
 

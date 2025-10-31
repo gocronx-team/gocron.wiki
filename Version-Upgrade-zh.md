@@ -1,4 +1,4 @@
-[English](../en/Version-Upgrade.md) | [中文](Home.md) | [返回目录](Home.md)
+[English](Version-Upgrade-en) | [中文](#) | [返回目录](Home-zh)
 
 ---
 

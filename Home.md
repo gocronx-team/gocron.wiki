@@ -1,14 +1,25 @@
-[English](en/Home.md) | [中文](#) | [返回目录](#)
+[English](Home-en) | [中文](Home-zh)
 
 ---
 
-## 目录
+## 中文文档 / Chinese Documentation
 
-* [配置文件](zh-CN/配置文件.md)
-* [定时任务](zh-CN/定时任务.md)
-* [日志管理](zh-CN/日志管理.md)
-* [API](zh-CN/API.md)
-* [安全-双因素认证(2FA)](zh-CN/安全-双因素认证.md)
-* [安全-TLS双向认证](zh-CN/安全-TLS双向认证.md)
-* [版本升级](zh-CN/版本升级.md)
-* [问题排查](zh-CN/问题排查.md)
+* [配置文件](Configuration-zh)
+* [定时任务](Scheduled-Tasks-zh)
+* [日志管理](Log-Management-zh)
+* [API](API-zh)
+* [安全-双因素认证(2FA)](Security-2FA-zh)
+* [安全-TLS双向认证](Security-TLS-zh)
+* [版本升级](Version-Upgrade-zh)
+* [问题排查](Troubleshooting-zh)
+
+## English Documentation
+
+* [Configuration](Configuration-en)
+* [Scheduled Tasks](Scheduled-Tasks-en)
+* [Log Management](Log-Management-en)
+* [API](API-en)
+* [Security - Two-Factor Authentication (2FA)](Security-2FA-en)
+* [Security - TLS Mutual Authentication](Security-TLS-en)
+* [Version Upgrade](Version-Upgrade-en)
+* [Troubleshooting](Troubleshooting-en)

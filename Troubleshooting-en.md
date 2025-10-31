@@ -1,4 +1,4 @@
-[English](Home.md) | [中文](../zh-CN/问题排查.md) | [Back to Directory](Home.md)
+[English](#) | [中文](Troubleshooting-zh)
 
 ---
 
