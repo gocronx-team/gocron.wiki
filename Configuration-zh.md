@@ -2,7 +2,7 @@
 
 ---
 
-> 配置文件路径 `~/.gocron/conf/app.ini`, 系统安装后自动创建
+> 配置文件路径 `.gocron/conf/app.ini`, 系统安装后自动创建
 
 * allow_ips 允许访问的客户端IP, 多个IP逗号分隔, 默认为空, 不限制
 * app.name  应用名称
