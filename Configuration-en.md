@@ -2,7 +2,7 @@
 
 ---
 
-> Configuration file path `~/.gocron/conf/app.ini`, automatically created after system installation
+> Configuration file path `.gocron/conf/app.ini`, automatically created after system installation
 
 * allow_ips - Allowed client IPs, multiple IPs separated by commas, default is empty (no restriction)
 * app.name - Application name
